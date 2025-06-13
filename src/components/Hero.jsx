@@ -1,0 +1,44 @@
+import heroImg from "../assets/hero.jpeg";
+import Button from "./Button";
+
+export default function Hero() {
+  return (
+    <>
+      {" "}
+      <section
+        className="relative w-full h-[90vh] bg-cover bg-center bg-no-repeat flex items-center justify-center"
+        style={{ backgroundImage: `url(${heroImg})` }}
+      >
+        <div className="absolute inset-0 bg-black/40"></div>
+        <div className="flex flex-col justify-center align-center z-10">
+          <h1 className=" -mt-10 mb-4 text-white text-4xl md:text-6xl lg:text-7xl 2xl:text-9xl font-bold uppercase text-center px-2 font-[Barlow-Condensed] font-bold">
+            Brew anywhere. Be anywhere.
+          </h1>
+          <p className="w-sm md:w-xl lg:w-2xl text-white text-sm md:text-md lg:text-lg xl:text-xl px-4 font-[Nunito] flex self-center font-extralight">
+            Whether you're exploring the mountains, working from a café, or
+            relaxing at home — our coffee is crafted to move with you. Enjoy
+            rich flavor and bold energy, wherever life takes you.
+          </p>
+          <div className="flex self-center absolute bottom-1/6">
+            <Button
+              text="POUR ON THE GO"
+              textColor="#221F20"
+              bgColor="white"
+              borderColor="black"
+              className="mt-6"
+            />
+          </div>
+        </div>
+
+        <div className="absolute bottom-4 left-1/2 transform -translate-x-1/2 z-10 text-white text-md cursor-pointer group">
+          <span className="flex items-center gap-2 text-white tracking-widest">
+            EXPLORE{" "}
+            <span className="transition-transform duration-300 group-hover:translate-y-1">
+              &#8595;
+            </span>
+          </span>
+        </div>
+      </section>
+    </>
+  );
+}

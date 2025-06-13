@@ -28,20 +28,20 @@ export default function Header() {
               ☰
             </button>
           </div>
-          <div className="hidden md:flex items-center space-x-6 z-10">
-            <p>SHOP</p>
-            <p>OUR STORY</p>
+          <div className="hidden md:flex items-center space-x-6 z-10 ">
+            <p className="cursor-pointer hover:underline">SHOP</p>
+            <p className="cursor-pointer hover:underline">OUR STORY</p>
           </div>
 
           {/* Center Logo */}
           <div className="absolute left-1/2 transform -translate-x-1/2 z-0">
-            <img src={logo} alt="espro logo" className="h-8" />
+            <img src={logo} alt="espro logo" className="h-8 cursor-alias" />
           </div>
 
           {/* Right */}
           <div className="hidden md:flex items-center space-x-6 md:space-x-2 lg:space-x-6 z-10">
-            <p>BREW GUIDES |</p>
-            <p>BLOG |</p>
+            <p className="cursor-pointer hover:underline">BREW GUIDES |</p>
+            <p className="cursor-pointer hover:underline">BLOG |</p>
             {/* Search */}
             <div>
               <svg
@@ -50,6 +50,7 @@ export default function Header() {
                 height="24"
                 fill="#000000"
                 viewBox="0 0 256 256"
+                className="cursor-pointer"
               >
                 <path d="M229.66,218.34l-50.07-50.06a88.11,88.11,0,1,0-11.31,11.31l50.06,50.07a8,8,0,0,0,11.32-11.32ZM40,112a72,72,0,1,1,72,72A72.08,72.08,0,0,1,40,112Z"></path>
               </svg>
@@ -62,6 +63,7 @@ export default function Header() {
                 height="24"
                 fill="#000000"
                 viewBox="0 0 256 256"
+                className="cursor-pointer"
               >
                 <path d="M230.92,212c-15.23-26.33-38.7-45.21-66.09-54.16a72,72,0,1,0-73.66,0C63.78,166.78,40.31,185.66,25.08,212a8,8,0,1,0,13.85,8c18.84-32.56,52.14-52,89.07-52s70.23,19.44,89.07,52a8,8,0,1,0,13.85-8ZM72,96a56,56,0,1,1,56,56A56.06,56.06,0,0,1,72,96Z"></path>
               </svg>
@@ -74,6 +76,7 @@ export default function Header() {
                 height="24"
                 fill="#000000"
                 viewBox="0 0 256 256"
+                className="cursor-pointer"
               >
                 <path d="M104,216a16,16,0,1,1-16-16A16,16,0,0,1,104,216Zm88-16a16,16,0,1,0,16,16A16,16,0,0,0,192,200ZM239.71,74.14l-25.64,92.28A24.06,24.06,0,0,1,191,184H92.16A24.06,24.06,0,0,1,69,166.42L33.92,40H16a8,8,0,0,1,0-16H40a8,8,0,0,1,7.71,5.86L57.19,64H232a8,8,0,0,1,7.71,10.14ZM221.47,80H61.64l22.81,82.14A8,8,0,0,0,92.16,168H191a8,8,0,0,0,7.71-5.86Z"></path>
               </svg>
