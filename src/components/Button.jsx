@@ -6,8 +6,9 @@ export default function Button({
   className = "",
 }) {
   return (
+    //m-2 px-10 py-4
     <button
-      className={`m-2 text-sm px-10 py-4 rounded-3xl font-[Josefin-Sans] font-semibold tracking-widest uppercase transition-all duration-300 hover:px-12  cursor-pointer ${className}`}
+      className={`text-sm rounded-3xl font-[Josefin-Sans] font-semibold tracking-widest uppercase transition-all duration-300 hover:px-12  cursor-pointer ${className}`}
       style={{
         border: `2px solid ${borderColor}`,
         backgroundColor: bgColor,

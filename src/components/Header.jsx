@@ -16,7 +16,7 @@ export default function Header() {
       </div>
 
       {/* Navbar */}
-      <div className="text-black py-3 px-4 bg-white shadow-sm font-[Josefin-Sans] font-semibold">
+      <div className="text-black py-3 px-4 bg-white shadow-sm font-[Josefin-Sans] font-semibold sticky top-0 z-50 bg-white shadow-md opacity-95">
         <div className="container mx-auto relative flex items-center justify-between p-4">
           {/* Left */}
           {/* Hamburger: Mobile only */}

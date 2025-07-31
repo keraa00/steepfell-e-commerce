@@ -40,7 +40,7 @@ const mobileCards = [
     rating: "★★★★★",
     left: 6,
     top: 10,
-    badge: { text: "BACK IN STOCK", color: "bg-[#8DB9CA]" },
+    // badge: { text: "BACK IN STOCK", color: "bg-[#8DB9CA]" },
   },
 ];
 

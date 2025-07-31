@@ -25,7 +25,7 @@ export default function Hero() {
               textColor="#221F20"
               bgColor="white"
               borderColor="black"
-              className="mt-6"
+              className="mt-6 px-10 py-4"
             />
           </div>
         </div>
