@@ -4,6 +4,7 @@ import Gallery from "./components/Gallery";
 import Header from "./components/Header";
 import Hero from "./components/Hero";
 import Products from "./components/Products";
+import Last from "./components/Last";
 
 function App() {
   return (
@@ -13,6 +14,7 @@ function App() {
       <Collection />
       <Gallery />
       <Products />
+      <Last />
     </>
   );
 }
