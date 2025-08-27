@@ -108,7 +108,7 @@ export default function Products() {
         <Button
           text="Shop all products"
           borderColor="black"
-          className="px-6 py-4"
+          className="px-6 py-2 mt-2"
         />
       </div>
     </div>
