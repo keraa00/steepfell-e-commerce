@@ -6,6 +6,13 @@ import past from "../assets/past-logo.png";
 import homegrounds from "../assets/homegrounds-logo.png";
 import martha from "../assets/martha-stewart-logo.png";
 import buzzfeed from "../assets/buzzfeed-logo.png";
+import { FaFacebook, FaInstagram } from "react-icons/fa";
+import slider1 from "../assets/slider1.png";
+import slider2 from "../assets/slider2.png";
+import slider3 from "../assets/slider3.png";
+import slider4 from "../assets/slider4.png";
+import slider5 from "../assets/slider5.png";
+import slider6 from "../assets/slider6.png";
 
 export default function Last() {
   return (
@@ -84,14 +91,34 @@ export default function Last() {
             moments with us #ESPRO
           </div>
           <div className="text-center">
-            Follow us on Instagram
-            <Button
-              text="Follow us on Instagram"
-              bgColor="transparent"
-              textColor="black"
-              borderColor="black"
-              className="m-2 px-8 py-4"
-            />{" "}
+            <button
+              className="inline-flex items-center justify-center gap-2 text-sm rounded-3xl font-semibold tracking-widest uppercase transition-all duration-300 hover:px-12 cursor-pointer m-2 px-10 py-4"
+              style={{
+                border: "2px solid black",
+                backgroundColor: "transparent",
+                color: "black",
+              }}
+            >
+              <FaInstagram className="shrink-0 text-lg" />
+              Follow us on Instagram
+            </button>
+          </div>
+        </div>
+
+        {/* Slider */}
+        <div className="mt-12 overflow-x-auto scrollbar-hide">
+          <div className="flex gap-4 px-4">
+            {[slider1, slider2, slider3, slider4, slider5, slider6].map(
+              (img, index) => (
+                <img
+                  key={index}
+                  src={img}
+                  alt={`slider-${index + 1}`}
+                  className={`h-60 w-auto flex-shrink-0 object-cover
+          ${index % 2 === 0 ? "translate-y-8" : "-translate-y-4"}`}
+                />
+              )
+            )}
           </div>
         </div>
       </div>
