@@ -30,60 +30,60 @@ export default function Footer() {
           <div key={i} className="w-1 h-1 bg-white rounded-full m-1"></div>
         ))}
       </div>
-
-      <div className="p-6 -mb-6">
-        <div className="text-white text-6xl">ESPRO</div>
-        <div className="text-white mt-4 text-sm">
-          <p>We’re here to help.</p>
-          <p>service@espro.com</p>
-          <p>1.844.377.7622</p>
-        </div>
-      </div>
-
-      <div className="p-6 text-white -mb-6">
-        <div className="font-bold">LEARN</div>
-        <div className="font-light">
-          <div>Blog</div>
-          <div>Our Story</div>
-          <div>Brew Guides</div>
-          <div>Retailers</div>
-        </div>
-      </div>
-
-      <div className="p-6 text-white -mb-6">
-        <div className="font-bold">SUPPORT</div>
-        <div className="font-light">
-          <div>FAQ</div>
-          <div>Shipping & Returns</div>
-          <div>Our Guarantee</div>
-        </div>
-      </div>
-
-      <div className="p-6 text-white -mb-6">
-        <div className="font-bold">COMPANY</div>
-        <div className="font-light">
-          <div>Contact</div>
-          <div>Join Us</div>
-          <div>Press</div>
-        </div>
-      </div>
-
-      {/* social media icons */}
-      <div className="p-6 text-white -mb-6">
-        <div className="font-bold">CONNECT WITH US</div>
-        <div className="font-light flex gap-4 mt-2">
-          <div className="">
-            <FaFacebook className="text-xl" />
-          </div>
-          <div>
-            <FaInstagram className="text-xl" />
-          </div>
-          <div>
-            <FaTwitter className="text-xl" />
+      <div className="md:flex md:flex-row items-center justify-center">
+        <div className="p-6 -mb-6">
+          <div className="text-white text-6xl">ESPRO</div>
+          <div className="text-white mt-4 text-sm">
+            <p>We’re here to help.</p>
+            <p>service@espro.com</p>
+            <p>1.844.377.7622</p>
           </div>
         </div>
-      </div>
 
+        <div className="p-6 text-white -mb-6">
+          <div className="font-bold">LEARN</div>
+          <div className="font-light">
+            <div>Blog</div>
+            <div>Our Story</div>
+            <div>Brew Guides</div>
+            <div>Retailers</div>
+          </div>
+        </div>
+
+        <div className="p-6 text-white -mb-6">
+          <div className="font-bold">SUPPORT</div>
+          <div className="font-light">
+            <div>FAQ</div>
+            <div>Shipping & Returns</div>
+            <div>Our Guarantee</div>
+          </div>
+        </div>
+
+        <div className="p-6 text-white -mb-6">
+          <div className="font-bold">COMPANY</div>
+          <div className="font-light">
+            <div>Contact</div>
+            <div>Join Us</div>
+            <div>Press</div>
+          </div>
+        </div>
+
+        {/* social media icons */}
+        <div className="p-6 text-white -mb-6">
+          <div className="font-bold">CONNECT WITH US</div>
+          <div className="font-light flex gap-4 mt-2">
+            <div className="">
+              <FaFacebook className="text-xl" />
+            </div>
+            <div>
+              <FaInstagram className="text-xl" />
+            </div>
+            <div>
+              <FaTwitter className="text-xl" />
+            </div>
+          </div>
+        </div>
+      </div>
       {/* Rights... */}
       <div className="p-6 mt-12 border-t max-w-7xl mx-auto text-white flex flex-col gap-2 items-center">
         <p>Copyright © 2021 Espro Inc.</p>
