@@ -88,7 +88,7 @@ export default function Header() {
         </div>
         {/* Mobile dropdown */}
         {mobileMenuOpen && (
-          <div className="md:hidden mt-3 px-4 space-y-2 flex flex-col justify-center">
+          <div className="md:hidden mt-3 px-4 space-y-2 flex flex-col justify-center font-[monospace]">
             <button className="block text-lg font-medium hover:underline">
               SHOP
             </button>

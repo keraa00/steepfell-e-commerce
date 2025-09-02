@@ -11,10 +11,10 @@ export default function Hero() {
       >
         <div className="absolute inset-0 bg-black/40"></div>
         <div className="flex flex-col justify-center align-center z-10">
-          <h1 className=" -mt-10 mb-4 text-white text-4xl md:text-6xl lg:text-7xl 2xl:text-9xl font-bold uppercase text-center px-2 font-[Barlow-Condensed] font-bold">
+          <h1 className=" -mt-10 mb-4 text-white text-4xl md:text-6xl lg:text-7xl 2xl:text-9xl font-bold uppercase text-center px-2 font-[monospace] tracking-wide font-bold">
             Brew anywhere. Be anywhere.
           </h1>
-          <p className="w-sm md:w-xl lg:w-2xl text-white text-sm md:text-md lg:text-lg xl:text-xl px-4 font-[Nunito] flex self-center font-extralight">
+          <p className="w-sm md:w-xl lg:w-2xl text-white text-sm md:text-md lg:text-lg xl:text-xl px-4 font-[Nunito] flex self-center font-thin">
             Whether you're exploring the mountains, working from a café, or
             relaxing at home — our coffee is crafted to move with you. Enjoy
             rich flavor and bold energy, wherever life takes you.

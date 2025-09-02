@@ -60,7 +60,7 @@ export default function Collection() {
       <div className="flex justify-center mt-12 font-[Josefin-Sans] text-xs tracking-wide">
         POUR YOUR BEST CUP WITH
       </div>
-      <div className="flex justify-center mt-2 text-[#221F20] font-[Barlow-Condensed] text-3xl font-bold">
+      <div className="flex justify-center mt-2 text-[#221F20] font-[monospace] text-3xl font-bold">
         OUR BEST SELLERS
       </div>
 
