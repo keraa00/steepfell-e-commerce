@@ -6,7 +6,7 @@ import past from "../assets/past-logo.png";
 import homegrounds from "../assets/homegrounds-logo.png";
 import martha from "../assets/martha-stewart-logo.png";
 import buzzfeed from "../assets/buzzfeed-logo.png";
-import { FaFacebook, FaInstagram } from "react-icons/fa";
+import { FaInstagram } from "react-icons/fa";
 import slider1 from "../assets/slider1.png";
 import slider2 from "../assets/slider2.png";
 import slider3 from "../assets/slider3.png";
