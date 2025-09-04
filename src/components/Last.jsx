@@ -7,12 +7,11 @@ import homegrounds from "../assets/homegrounds-logo.png";
 import martha from "../assets/martha-stewart-logo.png";
 import buzzfeed from "../assets/buzzfeed-logo.png";
 import { FaInstagram } from "react-icons/fa";
-import slider1 from "../assets/slider1.png";
-import slider2 from "../assets/slider2.png";
-import slider3 from "../assets/slider3.png";
-import slider4 from "../assets/slider4.png";
-import slider5 from "../assets/slider5.png";
-import slider6 from "../assets/slider6.png";
+import slider1 from "../assets/slider2.png";
+import slider2 from "../assets/slider3.png";
+import slider3 from "../assets/slider4.png";
+import slider4 from "../assets/slider5.png";
+import slider5 from "../assets/slider6.png";
 
 export default function Last() {
   return (
@@ -112,20 +111,18 @@ export default function Last() {
         {/* Slider */}
         <div className="mt-12 overflow-x-auto overflow-y-hidden scrollbar-hide">
           <div className="flex gap-4 px-4 items-center justify-center 2xl:gap-8">
-            {[slider1, slider2, slider3, slider4, slider5, slider6].map(
-              (img, index) => (
-                <img
-                  key={index}
-                  src={img}
-                  alt={`slider-${index + 1}`}
-                  className={`
+            {[slider1, slider2, slider3, slider4, slider5].map((img, index) => (
+              <img
+                key={index}
+                src={img}
+                alt={`slider-${index + 1}`}
+                className={`
             h-40 sm:h-52 md:h-60 lg:h-72 xl:h-80 2xl:h-96 
             w-auto flex-shrink-0 object-cover
             ${index % 2 === 0 ? "translate-y-8" : "-translate-y-4"}
           `}
-                />
-              )
-            )}
+              />
+            ))}
           </div>
         </div>
       </div>
