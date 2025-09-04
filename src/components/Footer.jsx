@@ -5,10 +5,10 @@ export default function Footer() {
     <div className="mt-12 bg-[#659AB1]">
       <div className="p-6">
         <div className="mt-4">
-          <p className="uppercase text-white text-3xl font-bold font-[monospace] tracking-tight text-center">
+          <p className="uppercase text-white text-3xl font-bold font-[monospace] tracking-tight text-center 2xl:text-7xl">
             NEVER MISS A DROP.
           </p>
-          <p className="text-[#EFF5F7] text-md font-[Nunito] mt-2 text-center">
+          <p className="text-[#EFF5F7] text-md font-[Nunito] mt-2 text-center 2xl:text-4xl 2xl:pt-8 2xl:pb-8">
             Sign up to be the first to know about exclusive new deals, product
             launches and more.
           </p>
@@ -17,9 +17,9 @@ export default function Footer() {
           <input
             type="email"
             placeholder="Enter your email"
-            className="flex-grow px-4 py-3 border-none rounded-l-lg focus:outline-none text-white font-semibold"
+            className="flex-grow px-4 py-3 border-none rounded-l-lg focus:outline-none text-white font-semibold 2xl:text-6xl"
           />
-          <button className="px-6 py-3 bg-transparent text-[#EFF5F7] font-bold border-none transition text-md">
+          <button className="px-6 py-3 bg-transparent text-[#EFF5F7] font-bold border-none transition text-md 2xl:text-5xl">
             Sign up
           </button>
         </div>
@@ -30,23 +30,23 @@ export default function Footer() {
           <div key={i} className="w-1 h-1 bg-white rounded-full m-1"></div>
         ))}
       </div>
-      <div className="md:flex md:flex-row items-center justify-center">
+      <div className="md:flex md:flex-row items-center justify-center 2xl:gap-64">
         <div className="p-6 -mb-6">
-          <div className="text-white text-6xl">ESPRO</div>
-          <div className="text-white mt-4 text-sm">
-            <p>We’re here to help.</p>
-            <p>service@espro.com</p>
-            <p>1.844.377.7622</p>
+          <div className="text-white text-6xl 2xl:text-8xl">ESPRO</div>
+          <div className="text-white mt-4 text-sm 2xl:text-3xl">
+            <p className="2xl:p-2">We’re here to help.</p>
+            <p className="2xl:p-2">service@espro.com</p>
+            <p className="2xl:p-2">1.844.377.7622</p>
           </div>
         </div>
 
         <div className="p-6 text-white -mb-6">
-          <div className="font-bold">LEARN</div>
-          <div className="font-light">
-            <div>Blog</div>
-            <div>Our Story</div>
-            <div>Brew Guides</div>
-            <div>Retailers</div>
+          <div className="font-bold 2xl:text-6xl">LEARN</div>
+          <div className="font-light 2xl:text-3xl">
+            <p className="2xl:p-2">Blog</p>
+            <p className="2xl:p-2">Our Story</p>
+            <p className="">Brew Guides</p>
+            <p>Retailers</p>
           </div>
         </div>
 

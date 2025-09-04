@@ -9,7 +9,7 @@ import Button from "./Button";
 export default function Products() {
   return (
     <div className="mt-12">
-      <div className="text-2xl uppercase font-bold font-[monospace] tracking-wider text-center mb-8">
+      <div className="text-2xl uppercase font-bold font-[monospace] tracking-wider text-center mb-8 lg:text-2xl 2xl:text-7xl">
         Explore our products
       </div>
 
@@ -28,7 +28,7 @@ export default function Products() {
           />
           {/* Shared overlay text (always visible) */}
           <div className="absolute top-4 left-4 z-10">
-            <div className="text-white uppercase font-bold tracking-wide text-md sm:text-base">
+            <div className="text-white uppercase font-bold tracking-wide text-md sm:text-base lg:text-xl 2xl:text-5xl">
               FRENCH PRESS
             </div>
           </div>
@@ -58,7 +58,7 @@ export default function Products() {
 
           {/* Shared overlay text (always visible) */}
           <div className="absolute top-4 left-4 z-10">
-            <div className="text-white uppercase font-bold tracking-wide text-md sm:text-base">
+            <div className="text-white uppercase font-bold tracking-wide text-md sm:text-base lg:text-xl 2xl:text-5xl">
               POUR OVER
             </div>
           </div>
@@ -88,7 +88,7 @@ export default function Products() {
 
           {/* Shared overlay text (always visible) */}
           <div className="absolute top-4 left-4 z-10">
-            <div className="text-white uppercase font-bold tracking-wide text-md sm:text-base">
+            <div className="text-white uppercase font-bold tracking-wide text-md sm:text-base lg:text-xl 2xl:text-5xl">
               COLD BREW
             </div>
           </div>
@@ -108,7 +108,7 @@ export default function Products() {
         <Button
           text="Shop all products"
           borderColor="black"
-          className="px-6 py-2 mt-2"
+          className="px-6 py-2 mt-2 2xl:px-12 2xl:py-12 2xl:text-5xl"
         />
       </div>
     </div>

@@ -57,10 +57,10 @@ export default function Collection() {
 
   return (
     <>
-      <div className="flex justify-center mt-12 font-[Josefin-Sans] text-xs tracking-wide">
+      <div className="flex justify-center mt-12 font-[Josefin-Sans] text-xs lg:text-lg 2xl:text-3xl tracking-wide">
         POUR YOUR BEST CUP WITH
       </div>
-      <div className="flex justify-center mt-2 text-[#221F20] font-[monospace] text-3xl font-bold">
+      <div className="flex justify-center mt-2 text-[#221F20] font-[monospace] text-3xl lg:text-4xl  2xl:text-6xl font-bold">
         OUR BEST SELLERS
       </div>
 
