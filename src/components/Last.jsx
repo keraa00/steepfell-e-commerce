@@ -119,7 +119,11 @@ export default function Last() {
                 className={`
             h-40 sm:h-52 md:h-60 lg:h-72 xl:h-80 2xl:h-96 
             w-auto flex-shrink-0 object-cover
-            ${index % 2 === 0 ? "translate-y-8" : "-translate-y-4"}
+            ${
+              index % 2 === 0
+                ? "translate-y-8"
+                : "-translate-y-4 cursor-pointer"
+            }
           `}
               />
             ))}

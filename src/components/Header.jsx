@@ -45,7 +45,7 @@ export default function Header() {
             <p className="cursor-pointer hover:underline">BLOG |</p>
             {/* Search */}
             <div>
-              <FaSearch />
+              <FaSearch className="cursor-pointer" />
               {/* <svg
                 xmlns="http://www.w3.org/2000/svg"
                 width="24"
@@ -59,7 +59,7 @@ export default function Header() {
             </div>
             {/* User */}
             <div>
-              <FaUser />
+              <FaUser className="cursor-pointer" />
               {/* <svg
                 xmlns="http://www.w3.org/2000/svg"
                 width="24"
@@ -73,7 +73,7 @@ export default function Header() {
             </div>
             {/* Cart */}
             <div className="relative">
-              <FaCartPlus className="" />
+              <FaCartPlus className="cursor-pointer" />
               {/* <svg
                 xmlns="http://www.w3.org/2000/svg"
                 width="24"

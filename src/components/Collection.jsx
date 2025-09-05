@@ -126,7 +126,7 @@ export default function Collection() {
       {/* --- Desktop Layout --- */}
       <div className="hidden md:flex mt-12 gap-4 2xl:gap-44 justify-center">
         <div className="w-64 m-2 relative">
-          <img src={img1} alt="first product" />
+          <img src={img1} alt="first product" className="cursor-pointer" />
           <div className="text-yellow-400 text-md mb-2">★★★★★</div>
           <div className="text-[#221F20] font-[Josefin-Sans] text-sm font-semibold uppercase">
             ESPRO COFFEE FRENCH PRESS P7
@@ -140,7 +140,7 @@ export default function Collection() {
           </div>
         </div>
         <div className="w-64 m-2 relative">
-          <img src={img2} alt="second product" />
+          <img src={img2} alt="second product" className="cursor-pointer" />
           <div className="absolute top-4 left-1 bg-red-600 text-white text-[10px] px-2 py-[2px] rotate-[-90deg] font-bold shadow-md">
             SALE
           </div>
@@ -159,7 +159,7 @@ export default function Collection() {
           </div>
         </div>
         <div className="w-64 m-2 relative">
-          <img src={img3} alt="third product" />
+          <img src={img3} alt="third product" className="cursor-pointer" />
           <div className="absolute top-4 left-1 bg-[#6BBBAE] text-white text-[10px] px-2 py-[2px] rotate-[-90deg] font-bold shadow-md">
             NEW!
           </div>
@@ -170,7 +170,7 @@ export default function Collection() {
           <div className="text-sm text-[#221F20] mt-4">$99.95</div>
         </div>
         <div className="w-64 m-2 relative">
-          <img src={img4} alt="fourth product" />
+          <img src={img4} alt="fourth product" className="cursor-pointer" />
           <div className="absolute top-11 -left-5 bg-[#8DB9CA] text-white text-[10px] px-2 py-[2px] rotate-[-90deg] font-bold shadow-md">
             BACK IN STOCK
           </div>

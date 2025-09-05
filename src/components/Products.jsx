@@ -19,7 +19,7 @@ export default function Products() {
           <img
             src={img1}
             alt="Product 1"
-            className="w-full rounded-xl shadow-md"
+            className="w-full rounded-xl shadow-md cursor-pointer"
           />
           <img
             src={img1h}

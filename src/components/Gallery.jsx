@@ -26,17 +26,17 @@ export default function Gallery() {
         {/* Responsive image grid */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 w-full max-w-6xl">
           <img
-            className="w-full rounded-xl shadow-md object-cover"
+            className="w-full rounded-xl shadow-md object-cover cursor-pointer"
             src={gallery1}
             alt="product in hand"
           />
           <img
-            className="w-full rounded-xl shadow-md object-cover"
+            className="w-full rounded-xl shadow-md object-cover cursor-pointer"
             src={gallery2}
             alt="book on table"
           />
           <img
-            className="w-full rounded-xl shadow-md object-cover"
+            className="w-full rounded-xl shadow-md object-cover cursor-pointer"
             src={gallery6}
             alt="product in hand"
           />

@@ -19,7 +19,7 @@ export default function Footer() {
             placeholder="Enter your email"
             className="flex-grow px-4 py-3 border-none rounded-l-lg focus:outline-none text-white font-semibold 2xl:text-6xl"
           />
-          <button className="px-6 py-3 bg-transparent text-[#EFF5F7] font-bold border-none transition text-md 2xl:text-5xl">
+          <button className="px-6 py-3 bg-transparent text-[#EFF5F7] font-bold border-none transition text-md 2xl:text-5xl cursor-pointer">
             Sign up
           </button>
         </div>
@@ -73,13 +73,13 @@ export default function Footer() {
           <div className="font-bold">CONNECT WITH US</div>
           <div className="font-light flex gap-4 mt-2">
             <div className="">
-              <FaFacebook className="text-xl" />
+              <FaFacebook className="text-xl cursor-pointer" />
             </div>
             <div>
-              <FaInstagram className="text-xl" />
+              <FaInstagram className="text-xl cursor-pointer" />
             </div>
             <div>
-              <FaTwitter className="text-xl" />
+              <FaTwitter className="text-xl cursor-pointer" />
             </div>
           </div>
         </div>
