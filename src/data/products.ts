@@ -1,0 +1,300 @@
+import type { Product } from "../types";
+import { images } from "./images";
+
+/**
+ * Catalog. The first four products and their prices come from the original site.
+ * Ratings, review counts, specs and copy are demo data.
+ * Products marked `// placeholder price` were added for this redesign; confirm before launch.
+ */
+export const products: Product[] = [
+  {
+    id: "p7-french-press",
+    slug: "p7-french-press",
+    name: "ESPRO P7 French Press",
+    shortName: "P7 French Press",
+    tagline: "Double-walled, double-filtered. The press for every morning.",
+    category: "french-press",
+    method: "french-press",
+    price: 109.95,
+    sizes: [
+      { label: "18 oz", price: 109.95 },
+      { label: "32 oz", price: 139.95 },
+    ],
+    rating: 4.9,
+    reviewCount: 1284,
+    badge: { label: "Best seller", tone: "forest" },
+    finishes: [
+      { name: "Brushed Stainless", hex: "#CACCCE", images: [images.p7Stainless] },
+      { name: "Matte Black", hex: "#221F20", images: [] },
+      { name: "Graphite", hex: "#676B6D", images: [] },
+      { name: "Forest", hex: "#285C4D", images: [] },
+      { name: "Midnight", hex: "#02205C", images: [] },
+    ],
+    hoverImage: images.pressPour,
+    lifestyle: [images.pressPour, images.cafePress],
+    description:
+      "Our signature press pairs a double micro-filter with a double-walled stainless steel body. You get a full-bodied cup without the grit, and it stays hot long after the first pour.",
+    details: [
+      "Double micro-filter keeps grit out of your cup",
+      "Filter separates coffee from grounds when you plunge, so it won't turn bitter",
+      "Double-walled, vacuum-insulated 18/8 stainless steel",
+      "Dishwasher-safe carafe and filter",
+    ],
+    specs: [
+      { label: "Capacity", value: "18 oz (532 ml) or 32 oz (946 ml)" },
+      { label: "Material", value: "18/8 stainless steel" },
+      { label: "Filter", value: "Double micro-filter" },
+      { label: "Insulation", value: "Double-walled, vacuum" },
+      { label: "Care", value: "Dishwasher safe" },
+    ],
+    inStock: true,
+    related: ["travel-press", "cold-brew-kit", "p0-ultralight"],
+    keywords: ["press", "insulated", "stainless", "french", "home", "big", "32 oz"],
+  },
+  {
+    id: "p6-french-press",
+    slug: "p6-french-press",
+    name: "ESPRO P6 French Press",
+    shortName: "P6 French Press",
+    tagline: "The double micro-filter in a sleek matte body.",
+    category: "french-press",
+    method: "french-press",
+    price: 89.95,
+    compareAt: 99.95,
+    rating: 5,
+    reviewCount: 642,
+    badge: { label: "Sale", tone: "clay" },
+    finishes: [
+      { name: "Matte Black", hex: "#221F20", images: [images.p6Black] },
+      { name: "Brushed Stainless", hex: "#CACCCE", images: [] },
+    ],
+    hoverImage: images.cafePress,
+    lifestyle: [images.cafePress],
+    description:
+      "Everything we love about the P7 in a lighter, matte-finished press. Same grit-free double micro-filter, same clean cup, at a price that makes it an easy first upgrade.",
+    details: [
+      "Double micro-filter for a clean, grit-free cup",
+      "Matte powder-coated finish",
+      "Ergonomic handle with a secure grip",
+      "Dishwasher-safe filter",
+    ],
+    specs: [
+      { label: "Capacity", value: "32 oz (946 ml)" },
+      { label: "Material", value: "Stainless steel, powder coat" },
+      { label: "Filter", value: "Double micro-filter" },
+      { label: "Care", value: "Hand wash body, dishwasher-safe filter" },
+    ],
+    inStock: true,
+    related: ["p7-french-press", "bloom-pour-over-kit", "travel-press"],
+    keywords: ["press", "matte", "black", "french", "sale"],
+  },
+  {
+    id: "bloom-pour-over-kit",
+    slug: "bloom-pour-over-kit",
+    name: "Bloom Pour Over Coffee Brewing Kit, 18 oz",
+    shortName: "Bloom Pour Over Kit",
+    tagline: "Flat-bed pour over for a bright, balanced cup.",
+    category: "pour-over",
+    method: "pour-over",
+    price: 99.95,
+    rating: 4.8,
+    reviewCount: 213,
+    badge: { label: "New", tone: "forest" },
+    finishes: [{ name: "Stainless & Glass", hex: "#CACCCE", images: [images.bloomKit, images.bloomOnBlue] }],
+    hoverImage: images.kitchenPourOver,
+    lifestyle: [images.pourOverKettle, images.kitchenPourOver, images.ugcBloomTopDown],
+    description:
+      "A flat-bottom brewer, an 18 oz glass carafe and a measuring scoop in one kit. The Bloom's wide, flat bed extracts evenly, so every pour tastes bright and balanced.",
+    details: [
+      "Flat-bottom brewer for even extraction",
+      "Heat-resistant borosilicate glass carafe",
+      "Stainless filter holder with silicone grip",
+      "Includes measuring scoop",
+    ],
+    specs: [
+      { label: "Capacity", value: "18 oz (532 ml)" },
+      { label: "Material", value: "Stainless steel, borosilicate glass" },
+      { label: "Filter", value: "Bloom flat-bottom paper filters" },
+      { label: "Care", value: "Dishwasher safe (carafe)" },
+    ],
+    inStock: true,
+    related: ["bloom-paper-filters", "p7-french-press", "cold-brew-kit"],
+    keywords: ["pour over", "drip", "filter", "glass", "carafe", "kit", "bright"],
+  },
+  {
+    id: "p0-ultralight",
+    slug: "p0-ultralight",
+    name: "ESPRO Ultralight Coffee Press P0",
+    shortName: "P0 Ultralight",
+    tagline: "Our lightest press, built for the pack.",
+    category: "french-press",
+    method: "french-press",
+    price: 44.95,
+    rating: 4.9,
+    reviewCount: 389,
+    badge: { label: "Back in stock", tone: "ink" },
+    finishes: [
+      { name: "Brushed Stainless", hex: "#CACCCE", images: [images.p0Stainless] },
+      { name: "Matte Black", hex: "#221F20", images: [] },
+      { name: "Forest", hex: "#285C4D", images: [] },
+      { name: "Midnight", hex: "#02205C", images: [] },
+      { name: "Graphite", hex: "#676B6D", images: [] },
+    ],
+    hoverImage: images.ugcBackpack,
+    lifestyle: [images.ugcBackpack, images.tentMorning],
+    description:
+      "Brew straight into the bottle, press, and drink from it on the trail. The P0 weighs next to nothing, clips to your pack and keeps the grounds where they belong.",
+    details: [
+      "Ultralight single-wall stainless steel",
+      "Micro-filter keeps grounds out of your sip",
+      "Brew and drink from the same bottle",
+      "Carry loop fits a carabiner",
+    ],
+    specs: [
+      { label: "Capacity", value: "12 oz (355 ml)" },
+      { label: "Material", value: "18/8 stainless steel" },
+      { label: "Filter", value: "Micro-filter" },
+      { label: "Care", value: "Hand wash" },
+    ],
+    inStock: true,
+    related: ["travel-press", "p7-french-press", "cold-brew-kit"],
+    keywords: ["travel", "camping", "hiking", "trail", "light", "ultralight", "outdoor"],
+  },
+  {
+    id: "travel-press",
+    slug: "travel-press",
+    name: "ESPRO Travel Coffee Press",
+    shortName: "Travel Press",
+    tagline: "French press coffee that fits your cup holder.",
+    category: "french-press",
+    method: "french-press",
+    price: 39.95, // placeholder price
+    rating: 4.8,
+    reviewCount: 957,
+    finishes: [
+      { name: "Matte Black", hex: "#221F20", images: [images.travelPressHands, images.travelPressMeadow] },
+    ],
+    hoverImage: images.travelPressTote,
+    lifestyle: [images.travelPressTote, images.ugcTailgate],
+    description:
+      "Have your French pressed coffee anywhere. A double micro-filter eliminates grit for your smoothest cup on the go, and the mug fits right in a car cup holder or a bike's water bottle cage.",
+    details: [
+      "Double micro-filter for a grit-free cup",
+      "Vacuum-insulated, keeps coffee hot for hours",
+      "Fits car cup holders and bike bottle cages",
+      "Leak-proof sip lid",
+    ],
+    specs: [
+      { label: "Capacity", value: "12 oz (355 ml)" },
+      { label: "Material", value: "Stainless steel, powder coat" },
+      { label: "Filter", value: "Double micro-filter" },
+      { label: "Insulation", value: "Double-walled, vacuum" },
+    ],
+    inStock: true,
+    related: ["p0-ultralight", "p7-french-press", "cold-brew-kit"],
+    keywords: ["travel", "mug", "commute", "car", "bike", "office", "on the go"],
+  },
+  {
+    id: "p5-french-press",
+    slug: "p5-french-press",
+    name: "ESPRO P5 Glass French Press",
+    shortName: "P5 Glass Press",
+    tagline: "Watch it brew. Glass carafe, steel frame.",
+    category: "french-press",
+    method: "french-press",
+    price: 69.95, // placeholder price
+    rating: 4.7,
+    reviewCount: 318,
+    finishes: [{ name: "Glass & Steel", hex: "#CACCCE", images: [images.p5Glass] }],
+    lifestyle: [images.whitePressBook],
+    description:
+      "A thick borosilicate glass carafe in a stainless frame, so you can watch the bloom happen. Same double micro-filter as the P7 for a clean, full-bodied cup.",
+    details: [
+      "Borosilicate glass carafe, stainless frame",
+      "Double micro-filter",
+      "Cool-touch handle",
+      "Dishwasher safe",
+    ],
+    specs: [
+      { label: "Capacity", value: "32 oz (946 ml)" },
+      { label: "Material", value: "Borosilicate glass, stainless steel" },
+      { label: "Filter", value: "Double micro-filter" },
+      { label: "Care", value: "Dishwasher safe" },
+    ],
+    inStock: false,
+    related: ["p7-french-press", "p6-french-press", "bloom-pour-over-kit"],
+    keywords: ["glass", "press", "french", "classic"],
+  },
+  {
+    id: "cold-brew-kit",
+    slug: "cold-brew-kit",
+    name: "ESPRO Cold Brew Kit, 32 oz",
+    shortName: "Cold Brew Kit",
+    tagline: "Steep overnight. Press. Pour over ice.",
+    category: "cold-brew",
+    method: "cold-brew",
+    price: 54.95, // placeholder price
+    rating: 4.8,
+    reviewCount: 174,
+    finishes: [{ name: "Amber & Steel", hex: "#8A5A2B", images: [images.coldBrewBottle] }],
+    hoverImage: images.coldBrewPour,
+    lifestyle: [images.coldBrewPour, images.ugcIced],
+    description:
+      "Steep overnight, press, pour. The micro-filter cap keeps the grounds in the bottle, so your concentrate comes out clean, smooth and low in acidity.",
+    details: [
+      "Makes up to 32 oz of concentrate",
+      "Micro-filter cap, no paper filters needed",
+      "Fits in the fridge door",
+      "Dishwasher-safe filter",
+    ],
+    specs: [
+      { label: "Capacity", value: "32 oz (946 ml)" },
+      { label: "Material", value: "Glass bottle, stainless filter cap" },
+      { label: "Steep time", value: "12 to 18 hours" },
+      { label: "Care", value: "Dishwasher-safe filter" },
+    ],
+    inStock: true,
+    related: ["p7-french-press", "bloom-pour-over-kit", "travel-press"],
+    keywords: ["cold brew", "iced", "summer", "concentrate", "fridge", "smooth"],
+  },
+  {
+    id: "bloom-paper-filters",
+    slug: "bloom-paper-filters",
+    name: "Bloom Paper Filters, 100 ct",
+    shortName: "Bloom Filters",
+    tagline: "Flat-bottom filters made for the Bloom.",
+    category: "accessories",
+    method: "pour-over",
+    price: 12.95, // placeholder price
+    rating: 4.9,
+    reviewCount: 96,
+    finishes: [{ name: "Natural White", hex: "#F4F1EA", images: [images.ugcBloomTopDown] }],
+    lifestyle: [],
+    description:
+      "Fluted, flat-bottom paper filters sized for the Bloom brewer. Rinse once with hot water for a clean, paper-free taste.",
+    details: ["100 filters per pack", "Fluted walls for an even flow", "Compostable"],
+    specs: [
+      { label: "Count", value: "100 filters" },
+      { label: "Fits", value: "Bloom Pour Over" },
+      { label: "Material", value: "Unbleached paper" },
+    ],
+    inStock: true,
+    related: ["bloom-pour-over-kit"],
+    keywords: ["filter", "paper", "refill", "accessory", "pour over"],
+  },
+];
+
+export const productById = new Map(products.map((p) => [p.id, p]));
+export const productBySlug = new Map(products.map((p) => [p.slug, p]));
+
+/** Products featured in the home best-sellers rail, in order. */
+export const bestSellerIds = [
+  "p7-french-press",
+  "p6-french-press",
+  "bloom-pour-over-kit",
+  "p0-ultralight",
+  "travel-press",
+  "cold-brew-kit",
+];
+
+export const FREE_SHIPPING_THRESHOLD = 49;
