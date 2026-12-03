@@ -6,7 +6,7 @@ export default function BrewLab() {
     <>
       <Seo
         title="Brew Lab"
-        description="Dial in your coffee-to-water ratio, follow a guided brew timer and find the ESPRO brewer that fits your routine."
+        description="Dial in your coffee-to-water ratio, follow a guided brew timer and find the Steepfell brewer that fits your routine."
       />
       <PagePlaceholder
         eyebrow="Brew Lab"

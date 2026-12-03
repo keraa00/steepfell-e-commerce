@@ -6,7 +6,7 @@ import { products } from "../data/products";
 export default function Shop() {
   return (
     <>
-      <Seo title="Shop" description="Shop ESPRO French presses, pour over kits, cold brew gear and accessories." />
+      <Seo title="Shop" description="Shop Steepfell French presses, pour over kits, cold brew gear and accessories." />
       <PagePlaceholder
         eyebrow="Shop"
         title="All products"

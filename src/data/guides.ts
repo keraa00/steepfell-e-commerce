@@ -6,7 +6,7 @@ export const guides: Guide[] = [
     slug: "french-press",
     title: "The grit-free French press",
     method: "french-press",
-    summary: "A full-bodied, clean cup in four minutes. Our everyday recipe for the P7 and P6.",
+    summary: "A full-bodied, clean cup in four minutes. Our everyday recipe for the Summit and Ridge presses.",
     totalTime: "5 min",
     difficulty: "Easy",
     yieldText: "2 cups (480 ml)",
@@ -38,19 +38,19 @@ export const guides: Guide[] = [
         body: "Pour right away or leave it in the press. With the grounds sealed off it won't turn bitter.",
       },
     ],
-    products: ["p7-french-press", "p6-french-press"],
+    products: ["summit-press", "ridge-press"],
   },
   {
     slug: "pour-over",
     title: "Bright, balanced pour over",
     method: "pour-over",
-    summary: "Three slow pours on the Bloom's flat bed for a clean, sweet cup.",
+    summary: "Three slow pours on the Meadow's flat bed for a clean, sweet cup.",
     totalTime: "4 min",
     difficulty: "Medium",
     yieldText: "1 to 2 cups (400 ml)",
     image: images.kitchenPourOver,
     imageAlt: "Person pouring water from a gooseneck kettle into a pour over brewer in a bright kitchen",
-    gear: ["Bloom Pour Over Kit", "Gooseneck kettle", "Scale", "Burr grinder (medium-fine)"],
+    gear: ["Meadow Pour Over Kit", "Gooseneck kettle", "Scale", "Burr grinder (medium-fine)"],
     steps: [
       {
         title: "Rinse",
@@ -77,7 +77,7 @@ export const guides: Guide[] = [
         seconds: 60,
       },
     ],
-    products: ["bloom-pour-over-kit", "bloom-paper-filters"],
+    products: ["meadow-pour-over-kit", "meadow-paper-filters"],
   },
   {
     slug: "cold-brew",
@@ -109,19 +109,19 @@ export const guides: Guide[] = [
         body: "Press the filter down, then pour over ice. Dilute 1:1 with water or milk to taste.",
       },
     ],
-    products: ["cold-brew-kit", "p7-french-press"],
+    products: ["cold-brew-kit", "summit-press"],
   },
   {
     slug: "trail-press",
     title: "Coffee on the trail",
     method: "french-press",
-    summary: "A proper camp coffee with the P0 or Travel Press, no grit in your last sip.",
+    summary: "A proper camp coffee with the Ultralight Trail Press or Commuter Press, no grit in your last sip.",
     totalTime: "6 min",
     difficulty: "Easy",
     yieldText: "1 cup (300 ml)",
     image: images.tentMorning,
     imageAlt: "Hiker drinking from a travel press outside a tent in the mountains",
-    gear: ["P0 Ultralight or Travel Press", "Camp stove", "Pre-ground or hand-ground coffee"],
+    gear: ["Ultralight Trail Press or Commuter Press", "Camp stove", "Pre-ground or hand-ground coffee"],
     steps: [
       {
         title: "Boil and rest",
@@ -144,7 +144,7 @@ export const guides: Guide[] = [
         seconds: 20,
       },
     ],
-    products: ["p0-ultralight", "travel-press"],
+    products: ["ultralight-trail-press", "commuter-press"],
   },
 ];
 

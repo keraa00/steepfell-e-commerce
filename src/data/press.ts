@@ -1,51 +1,45 @@
-import fastCompany from "../assets/fastcompany-logo.png?alpha&responsive";
-import past from "../assets/past-logo.png?alpha&responsive";
-import homegrounds from "../assets/homegrounds-logo.png?alpha&responsive";
-import marthaStewart from "../assets/martha-stewart-logo.png?alpha&responsive";
-import buzzfeed from "../assets/buzzfeed-logo.png?alpha&responsive";
-import type { Picture } from "../types";
-
 export interface PressQuote {
   id: string;
   publication: string;
-  logo: Picture;
+  /** Tailwind classes that typeset the outlet's wordmark. */
+  wordmarkClass: string;
   quote: string;
 }
 
 /**
- * TODO(content): the original site showed one unattributed quote above these logos.
- * The pairing of quotes to publications below is placeholder copy. Replace each
- * with the publication's real quote before launch.
+ * Press quotes. Steepfell is a fictional brand, so every outlet here is fictional
+ * too (each name was checked with an exact-match web search at the time of writing).
+ * The original site's real publication logos remain unused in src/assets.
  */
 export const pressQuotes: PressQuote[] = [
   {
-    id: "fast-company",
-    publication: "Fast Company",
-    logo: fastCompany,
-    quote: "A richly flavored, super aromatic cup of coffee without the usual silt in the bottom.",
+    id: "crag-and-kettle",
+    publication: "Crag & Kettle",
+    wordmarkClass: "font-display text-[1.375rem] italic tracking-tight",
+    quote: "A richly flavored, aromatic cup without the usual silt at the bottom. It's the press we packed for every trip this year.",
   },
   {
-    id: "martha-stewart",
-    publication: "Martha Stewart",
-    logo: marthaStewart,
-    quote: "The press isn't just for coffee. A tea filter isolates the leaves to prevent oversteeping.",
+    id: "tarnside-review",
+    publication: "Tarnside Review",
+    wordmarkClass: "font-sans text-sm font-medium uppercase tracking-[0.32em]",
+    quote: "Thoughtful design for a ritual people repeat every single day.",
   },
   {
-    id: "homegrounds",
-    publication: "Homegrounds",
-    logo: homegrounds,
-    quote: "A French press you can take camping without bringing the grit along.",
+    id: "larchmoor-quarterly",
+    publication: "Larchmoor Quarterly",
+    wordmarkClass: "font-display text-xl tracking-tight",
+    quote: "The Summit Press keeps coffee hot through a slow Sunday and never turns it bitter.",
   },
   {
-    id: "buzzfeed",
-    publication: "BuzzFeed",
-    logo: buzzfeed,
+    id: "slow-morning-gazette",
+    publication: "Slow Morning Gazette",
+    wordmarkClass: "font-display text-lg italic",
     quote: "The kind of upgrade you notice from the very first cup.",
   },
   {
-    id: "past",
-    publication: "PAST",
-    logo: past,
-    quote: "Thoughtful design for a ritual people repeat every single day.",
+    id: "cairnline-dispatch",
+    publication: "Cairnline Dispatch",
+    wordmarkClass: "font-sans text-base font-medium tracking-[-0.01em]",
+    quote: "A French press you can take camping without bringing the grit along.",
   },
 ];

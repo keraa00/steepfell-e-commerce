@@ -15,6 +15,6 @@ export const useQuiz = create<QuizState>()(
       setResult: (result) => set({ result }),
       reset: () => set({ result: null }),
     }),
-    { name: "espro-quiz", version: 1 },
+    { name: "steepfell-quiz", version: 1 },
   ),
 );

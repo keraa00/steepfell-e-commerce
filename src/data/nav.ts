@@ -45,8 +45,9 @@ export const announcements: { text: string; link?: NavLink }[] = [
 ];
 
 export const contact = {
-  email: "service@espro.com",
-  phoneDisplay: "1.844.377.7622",
-  phoneHref: "tel:+18443777622",
-  instagramTag: "https://www.instagram.com/explore/tags/espro/",
+  // Placeholder contact details for the demo store (555-01xx is a reserved fictional range).
+  email: "hello@steepfell.com",
+  phoneDisplay: "1.800.555.0142",
+  phoneHref: "tel:+18005550142",
+  instagramTag: "https://www.instagram.com/explore/tags/steepfell/",
 };

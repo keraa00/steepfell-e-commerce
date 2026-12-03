@@ -31,8 +31,8 @@ export default function MobileMenu() {
         <IconButton label="Close menu" onClick={close} className="-ml-2.5">
           <PiX aria-hidden />
         </IconButton>
-        <Link to="/" onClick={close} aria-label="ESPRO home" className="flex h-11 items-center text-ink">
-          <Logo className="h-[1.375rem] w-auto" />
+        <Link to="/" onClick={close} aria-label="Steepfell home" className="flex h-11 items-center text-ink">
+          <Logo className="text-[1.5rem]" />
         </Link>
         <span />
       </div>

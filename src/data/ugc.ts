@@ -34,14 +34,14 @@ export const ugcPosts: UgcPost[] = [
     caption: "Tailgate coffee, forest edition.",
   },
   {
-    id: "bloom-top-down",
-    image: images.ugcBloomTopDown,
+    id: "filter-top-down",
+    image: images.ugcPaperFilterTopDown,
     alt: "Top-down view of coffee blooming in a fluted paper filter",
     caption: "That first bloom.",
   },
   {
     id: "meadow",
-    image: images.travelPressMeadow,
+    image: images.commuterMeadow,
     alt: "Hand holding a black travel press above a green mountain meadow",
     caption: "Above the treeline.",
   },

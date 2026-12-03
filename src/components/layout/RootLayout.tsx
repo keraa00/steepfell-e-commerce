@@ -8,6 +8,7 @@ import { useUi } from "../../store/ui";
 import type { RouteHandle } from "../../types";
 import CartDrawer from "../overlay/CartDrawer";
 import SearchOverlay from "../overlay/SearchOverlay";
+import FlyToCart from "../product/FlyToCart";
 import AnnouncementBar from "./AnnouncementBar";
 import Footer from "./Footer";
 import Header from "./Header";
@@ -46,6 +47,7 @@ export default function RootLayout() {
       <Footer />
       <CartDrawer />
       <SearchOverlay />
+      <FlyToCart />
       <Toasts />
     </>
   );

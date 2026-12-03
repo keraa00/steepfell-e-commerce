@@ -70,7 +70,7 @@ export const useCart = create<CartState>()(
       clear: () => set({ lines: [] }),
     }),
     {
-      name: "espro-cart",
+      name: "steepfell-cart",
       version: 1,
       partialize: (state) => ({ lines: state.lines }),
       // Drop lines whose product no longer exists in the catalog.

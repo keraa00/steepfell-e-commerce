@@ -29,7 +29,7 @@
   --font-sans: "Space Grotesk", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
 
   /* Fluid display scale (375px → 1440px). */
-  --text-display-2xl: clamp(2.75rem, 1.25rem + 6.2vw, 6.25rem);
+  --text-display-2xl: clamp(2.75rem, 1.5rem + 4.6vw, 5.5rem);
   --text-display-2xl--line-height: 1;
   --text-display-2xl--letter-spacing: -0.025em;
   --text-display-xl: clamp(2.25rem, 1.4rem + 3.6vw, 4.5rem);

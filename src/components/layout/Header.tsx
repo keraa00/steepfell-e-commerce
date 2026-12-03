@@ -108,8 +108,8 @@ export default function Header({ transparent }: { transparent: boolean }) {
           </div>
 
           {/* Center: wordmark */}
-          <Link to="/" aria-label="ESPRO home" className="flex h-11 items-center px-1 text-ink">
-            <Logo className="h-[1.375rem] w-auto lg:h-6" />
+          <Link to="/" aria-label="Steepfell home" className="flex h-11 items-center px-1 text-ink">
+            <Logo className="text-[1.5rem] lg:text-[1.75rem]" />
           </Link>
 
           {/* Right: search, wishlist, cart */}

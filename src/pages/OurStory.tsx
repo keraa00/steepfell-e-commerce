@@ -4,7 +4,7 @@ import Seo from "../components/ui/Seo";
 export default function OurStory() {
   return (
     <>
-      <Seo title="Our story" description="Why ESPRO makes coffee gear for real life: on the trail, at the café and at home." />
+      <Seo title="Our story" description="Why Steepfell makes coffee gear for real life: on the trail, at the café and at home." />
       <PagePlaceholder
         eyebrow="Our story"
         title={

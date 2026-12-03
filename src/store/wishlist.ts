@@ -19,6 +19,6 @@ export const useWishlist = create<WishlistState>()(
       },
       remove: (productId) => set({ ids: get().ids.filter((id) => id !== productId) }),
     }),
-    { name: "espro-wishlist", version: 1 },
+    { name: "steepfell-wishlist", version: 1 },
   ),
 );

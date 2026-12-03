@@ -24,6 +24,6 @@ export const usePrefs = create<PrefsState>()(
       setCalculator: (patch) => set((state) => ({ calculator: { ...state.calculator, ...patch } })),
       setChime: (chime) => set({ chime }),
     }),
-    { name: "espro-prefs", version: 1 },
+    { name: "steepfell-prefs", version: 1 },
   ),
 );

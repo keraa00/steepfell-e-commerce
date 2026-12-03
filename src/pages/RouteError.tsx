@@ -11,7 +11,7 @@ export default function RouteError() {
 
   return (
     <main className="container-page flex min-h-dvh flex-col items-start justify-center gap-6 py-24">
-      <title>Something went wrong | ESPRO</title>
+      <title>Something went wrong | Steepfell</title>
       <p className="eyebrow text-clay-deep">Unexpected error</p>
       <h1 className="text-display-xl">
         That didn&rsquo;t <em>brew</em> right.

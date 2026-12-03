@@ -12,8 +12,8 @@ export default function Footer() {
     <footer className="on-dark bg-forest text-tan-light">
       <div className="container-page grid grid-cols-2 gap-x-6 gap-y-12 pb-12 pt-16 md:grid-cols-3 lg:grid-cols-[1.5fr_repeat(3,1fr)] lg:gap-x-8 lg:pt-20">
         <div className="col-span-2 max-w-sm md:col-span-3 lg:col-span-1">
-          <Link to="/" aria-label="ESPRO home" className="inline-flex h-11 items-center text-card">
-            <Logo className="h-7 w-auto" />
+          <Link to="/" aria-label="Steepfell home" className="inline-flex h-11 items-center text-card">
+            <Logo className="text-[2rem]" />
           </Link>
           <p className="mt-4 font-display text-display-sm text-card">
             Brew <em>anywhere.</em> Be anywhere.
@@ -37,7 +37,7 @@ export default function Footer() {
                 className="inline-flex min-h-11 items-center gap-2 underline-offset-4 hover:underline"
               >
                 <PiInstagramLogo aria-hidden className="text-lg" />
-                #ESPRO on Instagram
+                #steepfell on Instagram
                 <span className="sr-only">(opens in a new tab)</span>
               </a>
             </li>
@@ -65,7 +65,7 @@ export default function Footer() {
       <div className="border-t border-tan/25">
         <div className="container-page flex flex-col gap-2 py-6 text-xs text-tan sm:flex-row sm:items-center sm:justify-between">
           <p>
-            &copy; {year} ESPRO Inc. Demo store: no orders are placed and no payment is taken.
+            &copy; {year} Steepfell Co. Demo store: no orders are placed and no payment is taken.
           </p>
           <div className="flex items-center gap-4">
             <Link to="/help#terms" className="inline-flex min-h-11 items-center underline-offset-4 hover:underline">
