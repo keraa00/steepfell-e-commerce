@@ -47,8 +47,8 @@ const places: Place[] = [
     ),
     body: "Press at the counter, cap it and carry it to your desk. The Commuter Press stays hot through a long morning of emails and fits any cup holder on the way.",
     points: ["Vacuum-insulated for hours", "Leak-proof sip lid", "Fits cup holders and bike cages"],
-    image: images.cafePress,
-    alt: "Hands pressing a stainless French press on a café counter",
+    image: images.commuterTote,
+    alt: "Black Commuter Press tucked into a canvas tote next to a notebook",
     productId: "commuter-press",
   },
   {

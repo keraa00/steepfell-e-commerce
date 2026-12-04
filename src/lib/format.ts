@@ -1,7 +1,9 @@
 const currency = new Intl.NumberFormat("en-US", { style: "currency", currency: "USD" });
+const wholeCurrency = new Intl.NumberFormat("en-US", { style: "currency", currency: "USD", maximumFractionDigits: 0 });
 
+/** "$109.95", or "$49" for whole amounts (thresholds, filter bounds). */
 export function formatPrice(value: number): string {
-  return currency.format(value);
+  return Number.isInteger(value) ? wholeCurrency.format(value) : currency.format(value);
 }
 
 /** 90 → "1:30" */

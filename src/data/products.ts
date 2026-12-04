@@ -31,7 +31,7 @@ export const products: Product[] = [
       { name: "Midnight", hex: "#02205C", images: [] },
     ],
     hoverImage: images.pressPour,
-    lifestyle: [images.pressPour, images.cafePress],
+    lifestyle: [images.pressPour],
     description:
       "Our signature press pairs a double micro-filter with a double-walled stainless steel body. You get a full-bodied cup without the grit, and it stays hot long after the first pour.",
     details: [
@@ -69,7 +69,7 @@ export const products: Product[] = [
       { name: "Brushed Stainless", hex: "#CACCCE", images: [] },
     ],
     hoverImage: images.cafePress,
-    lifestyle: [images.cafePress],
+    lifestyle: [],
     description:
       "Everything we love about the Summit Press in a lighter, matte-finished body. Same grit-free double micro-filter, same clean cup, at a price that makes it an easy first upgrade.",
     details: [

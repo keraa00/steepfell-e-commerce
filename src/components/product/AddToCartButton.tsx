@@ -14,7 +14,7 @@ interface AddToCartButtonProps {
   qty?: number;
   /** Element containing the product photo that flies to the cart. */
   imageRef?: RefObject<HTMLElement | null>;
-  variant?: "quick" | "full";
+  variant?: "quick" | "full" | "compact";
   className?: string;
 }
 
@@ -62,7 +62,7 @@ export default function AddToCartButton({
         disabled
         className={cn(
           "label inline-flex items-center justify-center rounded-full bg-sand text-muted-2",
-          quick ? "h-11 px-4" : "h-14 w-full px-8",
+          quick ? "h-11 px-4" : variant === "compact" ? "h-12 px-6" : "h-14 w-full px-8",
           className,
         )}
       >
@@ -78,8 +78,13 @@ export default function AddToCartButton({
       aria-label={quick ? `Add ${product.shortName} to cart` : undefined}
       className={cn(
         "label relative inline-flex items-center justify-center overflow-hidden rounded-full transition-colors duration-300",
-        quick ? "h-11 min-w-11 bg-card/95 px-4 text-ink shadow-[var(--shadow-soft)] backdrop-blur hover:bg-ink hover:text-card" : "h-14 w-full bg-clay px-8 text-card hover:bg-clay-deep",
-        added && (quick ? "bg-forest text-card hover:bg-forest" : "bg-forest hover:bg-forest"),
+        quick ? "h-11 min-w-11 px-4 shadow-[var(--shadow-soft)]" : variant === "compact" ? "h-12 px-6" : "h-14 w-full px-8",
+        // Only one color set at a time so utility order can't decide the winner.
+        added
+          ? "bg-forest text-card"
+          : quick
+            ? "bg-card/95 text-ink backdrop-blur hover:bg-ink hover:text-card"
+            : "bg-clay text-card hover:bg-clay-deep",
         className,
       )}
     >

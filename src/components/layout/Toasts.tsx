@@ -9,7 +9,7 @@ const LazyToaster = lazy(() => import("./ToasterMount"));
  * modal makes #root inert). Loaded on idle, or immediately on the first toast.
  */
 export default function Toasts() {
-  const requested = useSyncExternalStore(toasterStore.subscribe, toasterStore.getSnapshot);
+  const requested = useSyncExternalStore(toasterStore.subscribe, toasterStore.getSnapshot, () => false);
 
   useEffect(() => {
     // Safari has no requestIdleCallback; a timeout is close enough.

@@ -202,3 +202,115 @@
     }
   }
 }
+
+/* ------------------------------------------------------------------
+   Components
+------------------------------------------------------------------- */
+@layer components {
+  /* Two overlapping native range inputs; only the thumbs take pointer events.
+     Each thumb has a 44px hit area with a 22px visible knob. */
+  .dual-range {
+    position: relative;
+    height: 2.75rem;
+  }
+  .dual-range input[type="range"] {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    background: transparent;
+    pointer-events: none;
+    appearance: none;
+    -webkit-appearance: none;
+  }
+  .dual-range input[type="range"]::-webkit-slider-runnable-track {
+    height: 2.75rem;
+    background: transparent;
+  }
+  .dual-range input[type="range"]::-moz-range-track {
+    background: transparent;
+  }
+  .dual-range input[type="range"]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    pointer-events: auto;
+    width: 2.75rem;
+    height: 2.75rem;
+    border: 0;
+    border-radius: 999px;
+    background: radial-gradient(circle, var(--color-card) 0 8px, var(--color-ink) 8.5px 11px, transparent 11.5px);
+    cursor: grab;
+  }
+  .dual-range input[type="range"]::-moz-range-thumb {
+    pointer-events: auto;
+    width: 2.75rem;
+    height: 2.75rem;
+    border: 0;
+    border-radius: 999px;
+    background: radial-gradient(circle, var(--color-card) 0 8px, var(--color-ink) 8.5px 11px, transparent 11.5px);
+    cursor: grab;
+  }
+  .dual-range input[type="range"]:focus-visible {
+    outline: none;
+  }
+  .dual-range input[type="range"]:focus-visible::-webkit-slider-thumb {
+    box-shadow: 0 0 0 2px var(--ring) inset;
+  }
+  .dual-range input[type="range"]:focus-visible::-moz-range-thumb {
+    box-shadow: 0 0 0 2px var(--ring) inset;
+  }
+
+  /* Single stepped slider (e.g. brew strength). Colors come from --range-* so it works on dark cards. */
+  .range-steps {
+    --range-track: var(--color-track);
+    --range-fill: var(--color-ink);
+    --range-knob: var(--color-card);
+    width: 100%;
+    height: 2.75rem;
+    margin: 0;
+    background: transparent;
+    appearance: none;
+    -webkit-appearance: none;
+    cursor: pointer;
+  }
+  .on-dark .range-steps {
+    --range-track: color-mix(in oklab, var(--color-tan) 35%, transparent);
+    --range-fill: var(--color-tan-light);
+    --range-knob: var(--color-forest);
+  }
+  .range-steps::-webkit-slider-runnable-track {
+    height: 4px;
+    border-radius: 999px;
+    background: var(--range-track);
+  }
+  .range-steps::-moz-range-track {
+    height: 4px;
+    border-radius: 999px;
+    background: var(--range-track);
+  }
+  .range-steps::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    width: 2.75rem;
+    height: 2.75rem;
+    margin-top: calc(2px - 1.375rem);
+    border: 0;
+    border-radius: 999px;
+    background: radial-gradient(circle, var(--range-knob) 0 8px, var(--range-fill) 8.5px 11px, transparent 11.5px);
+  }
+  .range-steps::-moz-range-thumb {
+    width: 2.75rem;
+    height: 2.75rem;
+    border: 0;
+    border-radius: 999px;
+    background: radial-gradient(circle, var(--range-knob) 0 8px, var(--range-fill) 8.5px 11px, transparent 11.5px);
+  }
+  .range-steps:focus-visible {
+    outline: none;
+  }
+  .range-steps:focus-visible::-webkit-slider-thumb {
+    box-shadow: 0 0 0 2px var(--ring) inset;
+  }
+  .range-steps:focus-visible::-moz-range-thumb {
+    box-shadow: 0 0 0 2px var(--ring) inset;
+  }
+}

@@ -1,5 +1,6 @@
-import type { ReactNode } from "react";
+import { useState, type ReactNode } from "react";
 import { m, useReducedMotion, type Variants } from "motion/react";
+import { isStaticTakeover } from "../../lib/first-load";
 import { EASE } from "../../lib/motion";
 
 const VIEWPORT = { once: true, margin: "0px 0px -10% 0px" } as const;
@@ -20,8 +21,9 @@ interface RevealProps {
 /** Fades a block up the first time it scrolls into view. */
 export default function Reveal({ children, className, delay }: RevealProps) {
   const reduce = useReducedMotion() ?? false;
+  const [instant] = useState(isStaticTakeover);
   return (
-    <m.div className={className} variants={itemVariants(reduce, delay)} initial="hidden" whileInView="show" viewport={VIEWPORT}>
+    <m.div className={className} variants={itemVariants(reduce, delay)} initial={instant ? false : "hidden"} whileInView="show" viewport={VIEWPORT}>
       {children}
     </m.div>
   );
@@ -29,10 +31,11 @@ export default function Reveal({ children, className, delay }: RevealProps) {
 
 /** Staggers its <RevealItem> children as the group scrolls into view. */
 export function RevealGroup({ children, className, stagger = 0.08 }: RevealProps & { stagger?: number }) {
+  const [instant] = useState(isStaticTakeover);
   return (
     <m.div
       className={className}
-      initial="hidden"
+      initial={instant ? false : "hidden"}
       whileInView="show"
       viewport={VIEWPORT}
       variants={{ hidden: {}, show: { transition: { staggerChildren: stagger } } }}

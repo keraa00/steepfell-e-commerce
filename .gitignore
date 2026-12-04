@@ -22,3 +22,6 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Build-time prerender output (deleted after injecting into dist)
+dist-prerender

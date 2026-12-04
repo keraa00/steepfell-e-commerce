@@ -14,5 +14,5 @@ export default function ToasterMount() {
     toasterStore.markReady();
   }, []);
 
-  return <Toaster position="bottom-center" offset={20} mobileOffset={16} style={toastStyle} toastOptions={{ duration: 5000 }} />;
+  return <Toaster position="bottom-center" offset={20} mobileOffset={{ bottom: "calc(16px + var(--sticky-bar-h, 0px))" }} style={toastStyle} toastOptions={{ duration: 5000 }} />;
 }

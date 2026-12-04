@@ -52,6 +52,8 @@ function panelMotion(variant: Variant, reduce: boolean) {
  * background. Used by the cart drawer, mobile menu, search, filters and lightbox.
  */
 export default function Overlay(props: OverlayProps) {
+  // Nothing to portal into during the build-time prerender.
+  if (typeof document === "undefined") return null;
   return createPortal(<AnimatePresence>{props.open && <OverlayPanel {...props} />}</AnimatePresence>, document.body);
 }
 

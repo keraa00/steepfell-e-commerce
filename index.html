@@ -5,6 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <meta name="theme-color" content="#F4EFE6" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
 
     <!-- Static defaults for crawlers that don't run JS. Removed at startup; each route renders its own. -->
     <title data-static-seo>Steepfell | Brew anywhere. Be anywhere.</title>
@@ -14,6 +17,11 @@
     <meta data-static-seo property="og:title" content="Steepfell | Brew anywhere. Be anywhere." />
     <meta data-static-seo property="og:description" content="Grit-free French presses, pour over and cold brew gear designed for the trail, the café and home." />
     <meta data-static-seo name="twitter:card" content="summary_large_image" />
+    <!-- TODO(deploy): make these absolute (https://your-domain/og.jpg) once the site has a domain. -->
+    <meta property="og:image" content="/og.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:image" content="/og.jpg" />
   </head>
   <body>
     <div id="root"></div>

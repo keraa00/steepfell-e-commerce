@@ -17,7 +17,7 @@ import gallery1 from "../assets/gallery1.png?responsive";
 import gallery2 from "../assets/gallery2.png?responsive";
 import gallery3 from "../assets/gallery3.png?responsive";
 import gallery4 from "../assets/gallery4.png?responsive";
-import gallery5 from "../assets/gallery5.png?responsive";
+import gallery5 from "../assets/gallery5-cropped.png?responsive";
 import gallery6 from "../assets/gallery6.png?responsive";
 import groupTravel from "../assets/Group-26.png?responsive";
 import slider2 from "../assets/slider2.png?responsive";

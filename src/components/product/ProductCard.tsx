@@ -19,6 +19,10 @@ interface ProductCardProps {
   product: Product;
   /** `sizes` attribute for the card image. */
   sizes: string;
+  /** Finish to show first (e.g. the one matching an active color filter). */
+  initialFinish?: string;
+  /** Above-the-fold card: load its photo eagerly. */
+  priority?: boolean;
   className?: string;
 }
 
@@ -26,8 +30,10 @@ interface ProductCardProps {
  * Product card: finish swatches (swap the photo where one exists, tint the
  * backdrop otherwise), hover image, badge, rating, price, wishlist and quick add.
  */
-function ProductCard({ product, sizes, className }: ProductCardProps) {
-  const [finish, setFinish] = useState(product.finishes[0].name);
+function ProductCard({ product, sizes, initialFinish, priority = false, className }: ProductCardProps) {
+  const [finish, setFinish] = useState(initialFinish ?? product.finishes[0].name);
+  // The hover photo only loads once a mouse actually hovers (never on touch screens).
+  const [hoverReady, setHoverReady] = useState(false);
   const imageRef = useRef<HTMLDivElement>(null);
   const navigate = useNavigate();
   const wished = useWishlist((s) => s.ids.includes(product.id));
@@ -47,7 +53,10 @@ function ProductCard({ product, sizes, className }: ProductCardProps) {
   };
 
   return (
-    <article className={cn("group/card lift relative flex h-full flex-col rounded-card bg-card p-2.5 pb-5", className)}>
+    <article
+      className={cn("group/card lift relative flex h-full flex-col rounded-card bg-card p-2.5 pb-5", className)}
+      onPointerEnter={(event) => event.pointerType === "mouse" && setHoverReady(true)}
+    >
       <div
         ref={imageRef}
         className="relative aspect-[4/5] overflow-hidden rounded-[14px] transition-[background-color] duration-500 ease-soft"
@@ -66,13 +75,14 @@ function ProductCard({ product, sizes, className }: ProductCardProps) {
                 src={photo}
                 alt=""
                 sizes={sizes}
+                priority={priority}
                 draggable={false}
                 className="block h-full"
-                imgClassName="h-full w-full object-contain p-5 mix-blend-multiply"
+                imgClassName="h-full w-full object-contain p-5 mix-blend-darken"
               />
             </m.div>
           </AnimatePresence>
-          {product.hoverImage && (
+          {product.hoverImage && hoverReady && (
             <Picture
               src={product.hoverImage}
               alt=""

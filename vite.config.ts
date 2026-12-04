@@ -5,7 +5,7 @@ import { imagetools, type DefaultDirectives } from "vite-imagetools";
 import { HERO_SIZES } from "./src/data/critical";
 
 /** Candidate srcset widths; each image only gets the ones below its own native width. */
-const WIDTH_STEPS = [240, 360, 480, 640, 800, 1080, 1280, 1600];
+const WIDTH_STEPS = [240, 360, 480, 560, 640, 720, 800, 960, 1080, 1280, 1600];
 
 /**
  * `import pic from "./photo.png?responsive"` (or `?aspect=4:5&responsive`) expands to
@@ -49,8 +49,8 @@ const HERO_AVIF = /["']?avif["']?\s*:\s*["'`]([^"'`]*\/hero-[^"'`]+\.avif[^"'`]*
 /**
  * Injects preloads for the critical path:
  * - the two main font files (every route);
- * - on "/" only, the hero AVIF and the lazy Home route chunk, via a tiny inline
- *   script so other routes don't download them.
+ * - on "/" only, the hero AVIF, via a tiny inline script so other routes skip it.
+ *   It also records the Home chunk list for the deferred loader in scripts/prerender.mjs.
  */
 function preloadCritical(): Plugin {
   return {
@@ -90,9 +90,35 @@ function preloadCritical(): Plugin {
           return tags;
         }
 
-        const script = `if(location.pathname==="/"){var d=document,h=d.head,l=d.createElement("link");l.rel="preload";l.as="image";l.type="image/avif";l.setAttribute("imagesrcset",${JSON.stringify(heroSrcset)});l.setAttribute("imagesizes",${JSON.stringify(HERO_SIZES)});l.setAttribute("fetchpriority","high");h.appendChild(l);${JSON.stringify(homeChunks)}.forEach(function(u){var m=d.createElement("link");m.rel="modulepreload";m.href=u;h.appendChild(m)})}`;
+        // The Home chunk list is exposed for the deferred app loader (scripts/prerender.mjs).
+        const script = `window.__SF_HOME_CHUNKS__=${JSON.stringify(homeChunks)};if(location.pathname==="/"){var l=document.createElement("link");l.rel="preload";l.as="image";l.type="image/avif";l.setAttribute("imagesrcset",${JSON.stringify(heroSrcset)});l.setAttribute("imagesizes",${JSON.stringify(HERO_SIZES)});l.setAttribute("fetchpriority","high");document.head.appendChild(l)}`;
         tags.push({ tag: "script", children: script, injectTo: "head" });
         return tags;
+      },
+    },
+  };
+}
+
+/**
+ * Inlines the (single, global) stylesheet into index.html so first paint doesn't
+ * wait on a render-blocking request. Font and image URLs inside stay absolute.
+ */
+function inlineCss(): Plugin {
+  return {
+    name: "steepfell:inline-css",
+    apply: "build",
+    transformIndexHtml: {
+      order: "post",
+      handler(html, ctx) {
+        // Move the styles to the end of <head> so preload hints above them are seen first.
+        let styles = "";
+        const stripped = html.replace(/<link rel="stylesheet"[^>]*href="\/([^"]+\.css)"[^>]*>/g, (tag, fileName: string) => {
+          const asset = ctx.bundle?.[fileName];
+          if (!asset || asset.type !== "asset") return tag;
+          styles += String(asset.source);
+          return "";
+        });
+        return styles ? stripped.replace("</head>", `<style>${styles}</style>\n  </head>`) : stripped;
       },
     },
   };
@@ -105,5 +131,6 @@ export default defineConfig({
     tailwindcss(),
     imagetools({ defaultDirectives: responsiveDirectives }),
     preloadCritical(),
+    inlineCss(),
   ],
 });
