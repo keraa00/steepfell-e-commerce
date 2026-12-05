@@ -77,8 +77,8 @@ Compared with the original single-page site, the home page went from a Performan
 Requires **Node.js 20+** and npm.
 
 ```bash
-git clone <repository-url> steepfell
-cd steepfell
+git clone https://github.com/keraa00/steepfell-e-commerce.git
+cd steepfell-e-commerce
 npm install
 npm run dev
 ```
@@ -162,6 +162,6 @@ The site is deployed on **[Vercel](https://vercel.com)** with the Vite preset:
 
 ## Credits
 
-Designed and built by Kerim.
+Designed and built by Kerim ([@keraa00](https://github.com/keraa00)).
 
 Fraunces and Space Grotesk are licensed under the SIL Open Font License. Icons are from [Phosphor](https://phosphoricons.com).
